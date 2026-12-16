@@ -11,7 +11,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-BehzadBS3487-181717?style=for-the-badge&logo=github)](https://github.com/BehzadBS3487)
-[![GitLab](https://img.shields.io/badge/GitLab-My_Projects-FC6D26?style=for-the-badge&logo=gitlab)](https://gitlab.com/)
+[![GitLab](https://img.shields.io/badge/GitLab-My_Projects-FC6D26?style=for-the-badge&logo=gitlab)](https://gitlab.com/Behzad3487)
 
 </div>
 
